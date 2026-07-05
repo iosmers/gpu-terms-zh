@@ -4,7 +4,7 @@
 
 文档站点使用 MkDocs 构建，并可部署到 Read the Docs：
 
-- 在线文档（Read the Docs）：`https://gpu-glossary-zh.readthedocs.io/`
+- 在线文档（Read the Docs）：`https://gpu-terms-zh.readthedocs.io/`
 - 原始英文项目：[modal-labs/gpu-glossary](https://github.com/modal-labs/gpu-glossary)
 
 ## 本地预览

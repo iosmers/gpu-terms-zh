@@ -1,8 +1,8 @@
 site_name: GPU 术语表
 site_description: 面向 GPU 编程与性能优化的中文术语表
-site_url: https://gpu-glossary-zh.readthedocs.io/
-repo_url: https://github.com/miter6/gpu-glossary-zh
-repo_name: gpu-glossary-zh
+site_url: https://gpu-terms-zh.readthedocs.io/
+repo_url: https://github.com/<你的 GitHub 用户名>/gpu-terms-zh
+repo_name: gpu-terms-zh
 docs_dir: gpu-glossary
 site_dir: site
 theme:

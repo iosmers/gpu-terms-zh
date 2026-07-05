@@ -70,7 +70,7 @@ site/
 在 GitHub 上新建一个空仓库，例如：
 
 ```text
-gpu-glossary-zh
+gpu-terms-zh
 ```
 
 然后在本地执行：
@@ -80,14 +80,14 @@ git init
 git add .
 git commit -m "Initial Chinese GPU glossary site"
 git branch -M main
-git remote add origin https://github.com/<你的 GitHub 用户名>/gpu-glossary-zh.git
+git remote add origin https://github.com/<你的 GitHub 用户名>/gpu-terms-zh.git
 git push -u origin main
 ```
 
 如果你使用 SSH：
 
 ```bash
-git remote add origin git@github.com:<你的 GitHub 用户名>/gpu-glossary-zh.git
+git remote add origin git@github.com:<你的 GitHub 用户名>/gpu-terms-zh.git
 git push -u origin main
 ```
 
@@ -103,14 +103,14 @@ git push -u origin main
 4. 项目名称建议使用：
 
    ```text
-   gpu-glossary-zh
+   gpu-terms-zh
    ```
 
 5. 创建项目后触发构建。
 6. 构建成功后访问：
 
    ```text
-   https://gpu-glossary-zh.readthedocs.io/
+   https://gpu-terms-zh.readthedocs.io/
    ```
 
 如果你使用了其他项目名，访问地址会变为：
