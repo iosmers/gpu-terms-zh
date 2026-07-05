@@ -1,0 +1,35 @@
+/* Make the left navigation hierarchy easier to scan. */
+.md-nav--primary > .md-nav__list > .md-nav__item--section {
+  margin-top: 0.45rem;
+}
+
+.md-nav--primary > .md-nav__list > .md-nav__item--section > .md-nav__link {
+  margin-top: 0.65rem;
+  padding-top: 0.55rem;
+  border-top: 1px solid var(--md-default-fg-color--lightest);
+  color: var(--md-primary-fg-color);
+  font-size: 0.82rem;
+  font-weight: 700;
+  letter-spacing: 0.01em;
+}
+
+.md-nav--primary > .md-nav__list > .md-nav__item--section:first-of-type > .md-nav__link {
+  margin-top: 0;
+  border-top: 0;
+}
+
+.md-nav--primary > .md-nav__list > .md-nav__item--section > .md-nav .md-nav__link {
+  padding-left: 0.55rem;
+  color: var(--md-default-fg-color--light);
+  font-size: 0.68rem;
+  font-weight: 400;
+}
+
+.md-nav--primary > .md-nav__list > .md-nav__item--section > .md-nav .md-nav__link:hover,
+.md-nav--primary > .md-nav__list > .md-nav__item--section > .md-nav .md-nav__link--active {
+  color: var(--md-primary-fg-color);
+}
+
+.md-nav--primary > .md-nav__list > .md-nav__item:not(.md-nav__item--section) > .md-nav__link {
+  font-weight: 600;
+}

@@ -1,0 +1,13 @@
+# Python / MkDocs
+.venv/
+__pycache__/
+*.py[cod]
+site/
+
+# Node / optional tooling
+node_modules/
+package-lock.json
+
+# Generated / local artifacts
+dist/
+.DS_Store

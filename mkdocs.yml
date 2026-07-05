@@ -1,0 +1,126 @@
+site_name: GPU 术语表
+site_description: 面向 GPU 编程与性能优化的中文术语表
+site_url: https://gpu-glossary-zh.readthedocs.io/
+repo_url: https://github.com/miter6/gpu-glossary-zh
+repo_name: gpu-glossary-zh
+docs_dir: gpu-glossary
+site_dir: site
+theme:
+  name: material
+  language: zh
+  features:
+    - navigation.sections
+    - navigation.indexes
+    - navigation.top
+    - search.highlight
+    - search.suggest
+extra_css:
+  - assets/stylesheets/extra.css
+markdown_extensions:
+  - admonition
+  - attr_list
+  - md_in_html
+  - tables
+  - toc:
+      permalink: true
+plugins:
+  - search:
+      lang:
+        - zh
+        - en
+validation:
+  links:
+    anchors: warn
+    absolute_links: warn
+    unrecognized_links: warn
+    not_found: warn
+nav:
+  - 首页: index.md
+  - 设备硬件:
+      - 设备硬件概览: device-hardware.md
+      - CUDA 设备架构: device-hardware/cuda-device-architecture.md
+      - Streaming Multiprocessor（SM）: device-hardware/streaming-multiprocessor.md
+      - GPU Core: device-hardware/core.md
+      - Special Function Unit（SFU）: device-hardware/special-function-unit.md
+      - Load/Store Unit（LSU）: device-hardware/load-store-unit.md
+      - Warp Scheduler: device-hardware/warp-scheduler.md
+      - CUDA Core: device-hardware/cuda-core.md
+      - Tensor Core: device-hardware/tensor-core.md
+      - Tensor Memory Accelerator（TMA）: device-hardware/tensor-memory-accelerator.md
+      - SM 架构: device-hardware/streaming-multiprocessor-architecture.md
+      - Texture Processing Cluster（TPC）: device-hardware/texture-processing-cluster.md
+      - Graphics/GPU Processing Cluster（GPC）: device-hardware/graphics-processing-cluster.md
+      - 寄存器文件: device-hardware/register-file.md
+      - L1 数据缓存: device-hardware/l1-data-cache.md
+      - Tensor Memory: device-hardware/tensor-memory.md
+      - GPU RAM: device-hardware/gpu-ram.md
+  - 设备软件:
+      - 设备软件概览: device-software.md
+      - CUDA 编程模型: device-software/cuda-programming-model.md
+      - Streaming Assembler（SASS）: device-software/streaming-assembler.md
+      - Parallel Thread Execution（PTX）: device-software/parallel-thread-execution.md
+      - Compute Capability: device-software/compute-capability.md
+      - CUDA 线程: device-software/thread.md
+      - warp: device-software/warp.md
+      - warpgroup: device-software/warpgroup.md
+      - Cooperative Thread Array: device-software/cooperative-thread-array.md
+      - CUDA kernel（核函数）: device-software/kernel.md
+      - CUDA 线程块: device-software/thread-block.md
+      - 线程块网格: device-software/thread-block-grid.md
+      - CUDA 线程层次结构: device-software/thread-hierarchy.md
+      - CUDA 内存层次结构: device-software/memory-hierarchy.md
+      - 寄存器: device-software/registers.md
+      - 共享内存: device-software/shared-memory.md
+      - 全局内存: device-software/global-memory.md
+      - CUDA Tile 编程模型: device-software/cuda-tile-programming-model.md
+  - 主机端软件:
+      - 主机端软件概览: host-software.md
+      - CUDA 软件平台: host-software/cuda-software-platform.md
+      - CUDA C++ 编程语言: host-software/cuda-c.md
+      - NVIDIA GPU Driver: host-software/nvidia-gpu-drivers.md
+      - nvidia.ko: host-software/nvidia-ko.md
+      - CUDA Driver API: host-software/cuda-driver-api.md
+      - libcuda.so: host-software/libcuda.md
+      - NVIDIA Management Library（NVML）: host-software/nvml.md
+      - libnvml.so: host-software/libnvml.md
+      - nvidia-smi: host-software/nvidia-smi.md
+      - CUDA Runtime API: host-software/cuda-runtime-api.md
+      - libcudart.so: host-software/libcudart.md
+      - CUDA Graph: host-software/cuda-graph.md
+      - NVIDIA CUDA Compiler Driver（nvcc）: host-software/nvcc.md
+      - NVIDIA Runtime Compiler（nvrtc）: host-software/nvrtc.md
+      - NVIDIA CUDA Profiling Tools Interface（CUPTI）: host-software/cupti.md
+      - NVIDIA Nsight Systems: host-software/nsight-systems.md
+      - CUDA Binary Utilities: host-software/cuda-binary-utilities.md
+      - cuBLAS: host-software/cublas.md
+      - cuDNN: host-software/cudnn.md
+      - CUTLASS: host-software/cutlass.md
+      - CuTe: host-software/cute.md
+      - cuTile BASIC: host-software/cutile-basic.md
+      - CuTe DSL: host-software/cute-dsl.md
+  - 性能:
+      - 性能概览: perf.md
+      - 性能瓶颈: perf/performance-bottleneck.md
+      - Roofline 模型: perf/roofline-model.md
+      - compute-bound: perf/compute-bound.md
+      - memory-bound: perf/memory-bound.md
+      - 算术强度: perf/arithmetic-intensity.md
+      - 开销: perf/overhead.md
+      - Little 法则: perf/littles-law.md
+      - 内存带宽: perf/memory-bandwidth.md
+      - 算术带宽: perf/arithmetic-bandwidth.md
+      - 延迟隐藏: perf/latency-hiding.md
+      - warp 执行状态: perf/warp-execution-state.md
+      - 活跃周期: perf/active-cycle.md
+      - 占用率: perf/occupancy.md
+      - 流水线利用率: perf/pipe-utilization.md
+      - 峰值速率: perf/peak-rate.md
+      - 发射效率: perf/issue-efficiency.md
+      - SM 利用率: perf/streaming-multiprocessor-utilization.md
+      - warp divergence: perf/warp-divergence.md
+      - scoreboard stall: perf/scoreboard-stall.md
+      - 分支效率: perf/branch-efficiency.md
+      - 内存合并访问: perf/memory-coalescing.md
+      - bank conflict: perf/bank-conflict.md
+      - 寄存器压力: perf/register-pressure.md
+  - 贡献者: contributors.md
